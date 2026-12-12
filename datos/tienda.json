@@ -1,21 +1,21 @@
 {
   "marca": "Hilana",
-  "lema": "Flores que no se marchitan y otras piezas de crochet hechas a mano",
+  "lema": "Crochet hecho a mano, punto a punto",
   "ciudad": "Córdoba",
   "whatsapp": "",
   "instagram": "hilana_studio",
   "mensaje_pedido": "¡Hola! Me interesa «{producto}». ¿Me cuentas colores y plazo?",
   "mensaje_encargo": "¡Hola! Quería encargar un ramo personalizado.",
   "categorias": [
-    "Ramos",
-    "Flores sueltas",
-    "Detalles"
+    "Amigurumis",
+    "Accesorios",
+    "Floristería"
   ],
   "productos": [
     {
       "id": "ramo-primavera",
       "nombre": "Ramo Primavera",
-      "categoria": "Ramos",
+      "categoria": "Floristería",
       "precio": 35,
       "desde": true,
       "descripcion": "7 flores variadas (margaritas, tulipanes y lavanda) con papel kraft y lazo.",
@@ -31,7 +31,7 @@
     {
       "id": "ramo-rosas",
       "nombre": "Ramo de rosas",
-      "categoria": "Ramos",
+      "categoria": "Floristería",
       "precio": 45,
       "desde": true,
       "descripcion": "12 rosas de crochet con hojas. Ideal para aniversarios y San Valentín.",
@@ -47,7 +47,7 @@
     {
       "id": "mini-ramo",
       "nombre": "Mini ramo",
-      "categoria": "Ramos",
+      "categoria": "Floristería",
       "precio": 18,
       "desde": false,
       "descripcion": "3 flores pequeñas, perfecto como detalle o regalo de última hora.",
@@ -61,7 +61,7 @@
     {
       "id": "girasol",
       "nombre": "Girasol",
-      "categoria": "Flores sueltas",
+      "categoria": "Floristería",
       "precio": 7,
       "desde": false,
       "descripcion": "Girasol con tallo de alambre forrado, de unos 35 cm.",
@@ -75,7 +75,7 @@
     {
       "id": "tulipan",
       "nombre": "Tulipán",
-      "categoria": "Flores sueltas",
+      "categoria": "Floristería",
       "precio": 5,
       "desde": false,
       "descripcion": "Tulipán suelto para montar tu propio ramo o ponerlo en un jarrón.",
@@ -92,7 +92,7 @@
     {
       "id": "llavero-flor",
       "nombre": "Llavero flor",
-      "categoria": "Detalles",
+      "categoria": "Accesorios",
       "precio": 6,
       "desde": false,
       "descripcion": "Llavero con una flor pequeña. Muy pedido como detalle para invitados.",

@@ -47,24 +47,37 @@ function pintar(tienda, categoria) {
     "<p>Pronto habrá novedades en esta categoría.</p>";
 }
 
+// "Floristería" -> "floristeria", para los enlaces #amigurumis, #accesorios…
+const slug = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, "-");
+
+function elegir(tienda, cat) {
+  document.querySelectorAll(".filtros button").forEach(x =>
+    x.setAttribute("aria-selected", x.textContent === cat ? "true" : "false"));
+  pintar(tienda, cat);
+}
+
 function filtros(tienda) {
   const caja = document.querySelector(".filtros");
-  ["Todo", ...tienda.categorias].forEach((cat, i) => {
+  ["Todo", ...tienda.categorias].forEach(cat => {
     const b = document.createElement("button");
     b.textContent = cat;
     b.setAttribute("role", "tab");
-    b.setAttribute("aria-selected", i === 0 ? "true" : "false");
-    b.addEventListener("click", () => {
-      caja.querySelectorAll("button").forEach(x => x.setAttribute("aria-selected", "false"));
-      b.setAttribute("aria-selected", "true");
-      pintar(tienda, cat);
-    });
+    b.addEventListener("click", () => elegir(tienda, cat));
     caja.appendChild(b);
   });
 }
 
+// Si la dirección termina en #amigurumis (o cualquier categoría), abre el catálogo en esa sección.
+function desdeEnlace(tienda) {
+  const cat = tienda.categorias.find(c => "#" + slug(c) === location.hash);
+  if (!cat) return false;
+  elegir(tienda, cat);
+  document.querySelector("#catalogo").scrollIntoView();
+  return true;
+}
+
 function textosGenerales(tienda) {
-  document.title = `${tienda.marca} · Artesanía y crochet hecho a mano`;
+  document.title = `${tienda.marca} · Crochet hecho a mano`;
   document.querySelectorAll("[data-marca]").forEach(e => (e.textContent = tienda.marca));
   document.querySelectorAll("[data-ciudad]").forEach(e => (e.textContent = tienda.ciudad));
   document.querySelectorAll("[data-lema]").forEach(e => (e.textContent = tienda.lema));
@@ -87,7 +100,8 @@ fetch("datos/tienda.json")
   .then(tienda => {
     textosGenerales(tienda);
     filtros(tienda);
-    pintar(tienda, "Todo");
+    if (!desdeEnlace(tienda)) elegir(tienda, "Todo");
+    addEventListener("hashchange", () => desdeEnlace(tienda));
   })
   .catch(() => {
     document.querySelector(".rejilla").innerHTML = "<p>No se ha podido cargar el catálogo.</p>";
