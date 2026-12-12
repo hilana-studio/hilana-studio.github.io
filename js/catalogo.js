@@ -26,6 +26,7 @@ function tarjeta(p, tienda) {
     <article class="tarjeta">
       <div class="foto">
         <img src="${escapar(p.foto)}" alt="${escapar(p.nombre)} de crochet" loading="lazy">
+        ${p.foto_referencia ? '<span class="referencia">foto de referencia</span>' : ""}
         ${(p.sello || (p.personalizable && "Personalizable")) ? `<span class="sello">${escapar(p.sello || "Personalizable")}</span>` : ""}
       </div>
       <div class="cuerpo">

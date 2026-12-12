@@ -21,9 +21,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/rosa.svg",
+      "foto": "https://images.unsplash.com/photo-1700171518313-5dd219beaaa6?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "tulipan",
@@ -33,9 +34,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/tulipan.svg",
+      "foto": "https://images.unsplash.com/photo-1768029120664-119e99b02e5b?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "clavel",
@@ -45,9 +47,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/clavel.svg",
+      "foto": "https://images.unsplash.com/photo-1700171394718-2457b1190444?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "amapola",
@@ -57,9 +60,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/amapola.svg",
+      "foto": "https://images.unsplash.com/photo-1700170447159-9d2d0da133a5?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "lavanda",
@@ -69,9 +73,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/lavanda.svg",
+      "foto": "https://images.unsplash.com/photo-1595301490405-0ae747be39f6?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "girasol",
@@ -81,9 +86,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/girasol.svg",
+      "foto": "https://images.unsplash.com/photo-1783943579121-da2fab12bbf9?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "ramo-de-6-claveles",
@@ -93,9 +99,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/ramo-claveles.svg",
+      "foto": "https://images.unsplash.com/photo-1700171458554-46cfd3f2a87a?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "ramo-de-6-rosas",
@@ -105,9 +112,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/ramo-rosas.svg",
+      "foto": "https://images.unsplash.com/photo-1700170928599-d7fc2d4ec97f?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "ramo-pequeno-con-3-flores-variadas",
@@ -117,9 +125,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/ramo-variado.svg",
+      "foto": "https://images.unsplash.com/photo-1700170447159-9d2d0da133a5?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "ramo-grande-con-6-flores-variadas-y-follaje",
@@ -129,9 +138,10 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/provisional/ramo-grande.svg",
+      "foto": "https://images.unsplash.com/photo-1700171458554-46cfd3f2a87a?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
-      "destacado": false
+      "destacado": false,
+      "foto_referencia": true
     },
     {
       "id": "peluche-ballena",
@@ -225,10 +235,11 @@
       "desde": false,
       "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
       "colores": [],
-      "foto": "img/provisional/rosa.svg",
+      "foto": "https://images.unsplash.com/photo-1700171518313-5dd219beaaa6?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
       "destacado": false,
-      "sello": "Patrón"
+      "sello": "Patrón",
+      "foto_referencia": true
     },
     {
       "id": "patron-tulipan",
@@ -238,10 +249,11 @@
       "desde": false,
       "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
       "colores": [],
-      "foto": "img/provisional/tulipan.svg",
+      "foto": "https://images.unsplash.com/photo-1768029120664-119e99b02e5b?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
       "destacado": false,
-      "sello": "Patrón"
+      "sello": "Patrón",
+      "foto_referencia": true
     },
     {
       "id": "patron-clavel",
@@ -251,10 +263,11 @@
       "desde": false,
       "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
       "colores": [],
-      "foto": "img/provisional/clavel.svg",
+      "foto": "https://images.unsplash.com/photo-1700171394718-2457b1190444?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
       "destacado": false,
-      "sello": "Patrón"
+      "sello": "Patrón",
+      "foto_referencia": true
     },
     {
       "id": "patron-amapola",
@@ -264,10 +277,11 @@
       "desde": false,
       "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
       "colores": [],
-      "foto": "img/provisional/amapola.svg",
+      "foto": "https://images.unsplash.com/photo-1700170447159-9d2d0da133a5?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
       "destacado": false,
-      "sello": "Patrón"
+      "sello": "Patrón",
+      "foto_referencia": true
     },
     {
       "id": "patron-lavanda",
@@ -277,10 +291,11 @@
       "desde": false,
       "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
       "colores": [],
-      "foto": "img/provisional/lavanda.svg",
+      "foto": "https://images.unsplash.com/photo-1595301490405-0ae747be39f6?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
       "destacado": false,
-      "sello": "Patrón"
+      "sello": "Patrón",
+      "foto_referencia": true
     },
     {
       "id": "patron-girasol",
@@ -290,10 +305,11 @@
       "desde": false,
       "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
       "colores": [],
-      "foto": "img/provisional/girasol.svg",
+      "foto": "https://images.unsplash.com/photo-1783943579121-da2fab12bbf9?w=800&h=800&fit=crop&q=75&auto=format",
       "personalizable": false,
       "destacado": false,
-      "sello": "Patrón"
+      "sello": "Patrón",
+      "foto_referencia": true
     },
     {
       "id": "patron-peluche-ballena",
