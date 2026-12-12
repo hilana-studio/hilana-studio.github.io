@@ -20,7 +20,7 @@ function escapar(texto) {
 }
 
 function tarjeta(p, tienda) {
-  const texto = tienda.mensaje_pedido.replace("{producto}", p.nombre);
+  const texto = tienda.mensaje_pedido.replace("{producto}", p.nombre).replace("{seccion}", p.categoria);
   const colores = (p.colores || []).map(c => `<span>${escapar(c)}</span>`).join("");
   return `
     <article class="tarjeta">
@@ -34,7 +34,7 @@ function tarjeta(p, tienda) {
         <div class="precio">${p.desde ? "<small>desde</small> " : ""}${euros.format(p.precio)}</div>
         ${p.descripcion ? `<p>${escapar(p.descripcion)}</p>` : ""}
         ${colores ? `<div class="colores">${colores}</div>` : ""}
-        <a class="boton" href="${enlaceContacto(tienda, texto)}" target="_blank" rel="noopener">Lo quiero</a>
+        <a class="boton" href="${enlaceContacto(tienda, texto)}" target="_blank" rel="noopener" data-mensaje="${escapar(texto)}">Lo quiero</a>
       </div>
     </article>`;
 }
@@ -88,6 +88,7 @@ function textosGenerales(tienda) {
   document.querySelectorAll("[data-lema]").forEach(e => (e.textContent = tienda.lema));
   document.querySelectorAll('[data-contacto="encargo"]').forEach(a => {
     a.href = enlaceContacto(tienda, tienda.mensaje_encargo);
+    a.dataset.mensaje = tienda.mensaje_encargo;
     a.target = "_blank"; a.rel = "noopener";
   });
   document.querySelectorAll('[data-contacto="instagram"]').forEach(a => {
@@ -100,10 +101,32 @@ function textosGenerales(tienda) {
   });
 }
 
+// Instagram no deja dejar el mensaje ya escrito (WhatsApp sí). Por eso, si se escribe
+// por Instagram, copiamos el mensaje al portapapeles y avisamos para que solo haya que pegarlo.
+function avisar(texto) {
+  let t = document.querySelector(".toast");
+  if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.textContent = texto;
+  t.classList.add("visible");
+  clearTimeout(avisar.temporizador);
+  avisar.temporizador = setTimeout(() => t.classList.remove("visible"), 6000);
+}
+
+function copiarAlPulsar(tienda) {
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[data-mensaje]");
+    if (!a || tienda.whatsapp) return;
+    navigator.clipboard?.writeText(a.dataset.mensaje)
+      .then(() => avisar("Mensaje copiado. En el chat de Instagram, mantén pulsado y pega."))
+      .catch(() => {});
+  });
+}
+
 fetch("datos/tienda.json")
   .then(r => r.json())
   .then(tienda => {
     textosGenerales(tienda);
+    copiarAlPulsar(tienda);
     filtros(tienda);
     if (!desdeEnlace(tienda)) elegir(tienda, "Todo");
     addEventListener("hashchange", () => desdeEnlace(tienda));

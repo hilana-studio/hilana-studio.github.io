@@ -4,7 +4,7 @@
   "ciudad": "Córdoba",
   "whatsapp": "",
   "instagram": "hilana_studio",
-  "mensaje_pedido": "¡Hola! Me interesa «{producto}». ¿Me cuentas colores y plazo?",
+  "mensaje_pedido": "Hola, me gustaría poder adquirir el producto {producto} de tu sección {seccion}. ¡Muchas gracias!",
   "mensaje_encargo": "¡Hola! Quería encargar un ramo personalizado.",
   "categorias": [
     "Amigurumis",
