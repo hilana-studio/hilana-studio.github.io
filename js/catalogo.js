@@ -64,7 +64,7 @@ function filtros(tienda) {
 }
 
 function textosGenerales(tienda) {
-  document.title = `${tienda.marca} · Flores de crochet hechas a mano`;
+  document.title = `${tienda.marca} · Artesanía y crochet hecho a mano`;
   document.querySelectorAll("[data-marca]").forEach(e => (e.textContent = tienda.marca));
   document.querySelectorAll("[data-ciudad]").forEach(e => (e.textContent = tienda.ciudad));
   document.querySelectorAll("[data-lema]").forEach(e => (e.textContent = tienda.lema));
