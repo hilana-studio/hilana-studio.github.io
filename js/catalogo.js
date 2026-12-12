@@ -1,7 +1,7 @@
 // Pinta el catálogo a partir de datos/tienda.json.
 // Para añadir o cambiar productos solo hay que editar ese JSON.
 
-const euros = new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR", maximumFractionDigits: 2 });
+const euros = new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR", minimumFractionDigits: 0, maximumFractionDigits: 2 });
 
 function enlaceContacto(tienda, texto) {
   if (tienda.whatsapp) {
@@ -31,7 +31,7 @@ function tarjeta(p, tienda) {
       <div class="cuerpo">
         <h3>${escapar(p.nombre)}</h3>
         <div class="precio">${p.desde ? "<small>desde</small> " : ""}${euros.format(p.precio)}</div>
-        <p>${escapar(p.descripcion)}</p>
+        ${p.descripcion ? `<p>${escapar(p.descripcion)}</p>` : ""}
         ${colores ? `<div class="colores">${colores}</div>` : ""}
         <a class="boton" href="${enlaceContacto(tienda, texto)}" target="_blank" rel="noopener">Lo quiero</a>
       </div>

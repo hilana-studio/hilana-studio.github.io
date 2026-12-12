@@ -13,61 +13,13 @@
   ],
   "productos": [
     {
-      "id": "ramo-primavera",
-      "nombre": "Ramo Primavera",
+      "id": "rosa",
+      "nombre": "Rosa",
       "categoria": "Floristería",
-      "precio": 35,
-      "desde": true,
-      "descripcion": "7 flores variadas (margaritas, tulipanes y lavanda) con papel kraft y lazo.",
-      "colores": [
-        "Pastel",
-        "Blanco y verde",
-        "A elegir"
-      ],
-      "foto": "img/placeholder.svg",
-      "personalizable": true,
-      "destacado": true
-    },
-    {
-      "id": "ramo-rosas",
-      "nombre": "Ramo de rosas",
-      "categoria": "Floristería",
-      "precio": 45,
-      "desde": true,
-      "descripcion": "12 rosas de crochet con hojas. Ideal para aniversarios y San Valentín.",
-      "colores": [
-        "Rojo",
-        "Rosa",
-        "Blanco"
-      ],
-      "foto": "img/placeholder.svg",
-      "personalizable": true,
-      "destacado": true
-    },
-    {
-      "id": "mini-ramo",
-      "nombre": "Mini ramo",
-      "categoria": "Floristería",
-      "precio": 18,
+      "precio": 8,
       "desde": false,
-      "descripcion": "3 flores pequeñas, perfecto como detalle o regalo de última hora.",
-      "colores": [
-        "Variado"
-      ],
-      "foto": "img/placeholder.svg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "girasol",
-      "nombre": "Girasol",
-      "categoria": "Floristería",
-      "precio": 7,
-      "desde": false,
-      "descripcion": "Girasol con tallo de alambre forrado, de unos 35 cm.",
-      "colores": [
-        "Amarillo"
-      ],
+      "descripcion": "",
+      "colores": [],
       "foto": "img/placeholder.svg",
       "personalizable": false,
       "destacado": false
@@ -76,31 +28,192 @@
       "id": "tulipan",
       "nombre": "Tulipán",
       "categoria": "Floristería",
-      "precio": 5,
+      "precio": 8,
       "desde": false,
-      "descripcion": "Tulipán suelto para montar tu propio ramo o ponerlo en un jarrón.",
-      "colores": [
-        "Rojo",
-        "Rosa",
-        "Amarillo",
-        "Lila"
-      ],
+      "descripcion": "",
+      "colores": [],
       "foto": "img/placeholder.svg",
       "personalizable": false,
       "destacado": false
     },
     {
-      "id": "llavero-flor",
-      "nombre": "Llavero flor",
+      "id": "clavel",
+      "nombre": "Clavel",
+      "categoria": "Floristería",
+      "precio": 6,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "amapola",
+      "nombre": "Amapola",
+      "categoria": "Floristería",
+      "precio": 6,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "lavanda",
+      "nombre": "Lavanda",
+      "categoria": "Floristería",
+      "precio": 5,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "girasol",
+      "nombre": "Girasol",
+      "categoria": "Floristería",
+      "precio": 8,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "ramo-de-6-claveles",
+      "nombre": "Ramo de 6 claveles",
+      "categoria": "Floristería",
+      "precio": 30,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "ramo-de-6-rosas",
+      "nombre": "Ramo de 6 rosas",
+      "categoria": "Floristería",
+      "precio": 40,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "ramo-pequeno-con-3-flores-variadas",
+      "nombre": "Ramo pequeño con 3 flores variadas",
+      "categoria": "Floristería",
+      "precio": 18,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "ramo-grande-con-6-flores-variadas-y-follaje",
+      "nombre": "Ramo grande con 6 flores variadas y follaje",
+      "categoria": "Floristería",
+      "precio": 40,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "peluche-ballena",
+      "nombre": "Peluche ballena",
+      "categoria": "Amigurumis",
+      "precio": 10,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "llavero-ajolote",
+      "nombre": "Llavero ajolote",
+      "categoria": "Amigurumis",
+      "precio": 6,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "choker",
+      "nombre": "Choker",
       "categoria": "Accesorios",
       "precio": 6,
       "desde": false,
-      "descripcion": "Llavero con una flor pequeña. Muy pedido como detalle para invitados.",
-      "colores": [
-        "A elegir"
-      ],
+      "descripcion": "",
+      "colores": [],
       "foto": "img/placeholder.svg",
-      "personalizable": true,
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "tobillera",
+      "nombre": "Tobillera",
+      "categoria": "Accesorios",
+      "precio": 2,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "bolso",
+      "nombre": "Bolso",
+      "categoria": "Accesorios",
+      "precio": 18,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "goma-de-pelo",
+      "nombre": "Goma de pelo",
+      "categoria": "Accesorios",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "diadema",
+      "nombre": "Diadema",
+      "categoria": "Accesorios",
+      "precio": 8,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/placeholder.svg",
+      "personalizable": false,
       "destacado": false
     }
   ]
