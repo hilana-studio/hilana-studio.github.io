@@ -26,7 +26,7 @@ function tarjeta(p, tienda) {
     <article class="tarjeta">
       <div class="foto">
         <img src="${escapar(p.foto)}" alt="${escapar(p.nombre)} de crochet" loading="lazy">
-        ${p.personalizable ? '<span class="sello">Personalizable</span>' : ""}
+        ${(p.sello || (p.personalizable && "Personalizable")) ? `<span class="sello">${escapar(p.sello || "Personalizable")}</span>` : ""}
       </div>
       <div class="cuerpo">
         <h3>${escapar(p.nombre)}</h3>
@@ -40,6 +40,10 @@ function tarjeta(p, tienda) {
 
 function pintar(tienda, categoria) {
   const rejilla = document.querySelector(".rejilla");
+  const aviso = document.querySelector(".aviso");
+  const textoAviso = (tienda.avisos || {})[categoria];
+  aviso.textContent = textoAviso || "";
+  aviso.hidden = !textoAviso;
   const lista = tienda.productos
     .filter(p => categoria === "Todo" || p.categoria === categoria)
     .sort((a, b) => (b.destacado === true) - (a.destacado === true));

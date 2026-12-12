@@ -9,7 +9,8 @@
   "categorias": [
     "Amigurumis",
     "Accesorios",
-    "Floristería"
+    "Floristería",
+    "Patrones"
   ],
   "productos": [
     {
@@ -20,7 +21,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/rosa.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -32,7 +33,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/tulipan.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -44,7 +45,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/clavel.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -56,7 +57,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/amapola.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -68,7 +69,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/lavanda.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -80,7 +81,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/girasol.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -92,7 +93,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/ramo-claveles.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -104,7 +105,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/ramo-rosas.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -116,7 +117,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/ramo-variado.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -128,7 +129,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/ramo-grande.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -140,7 +141,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/ballena.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -152,7 +153,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/ajolote.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -164,7 +165,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/choker.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -176,7 +177,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/tobillera.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -188,7 +189,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/bolso.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -200,7 +201,7 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/goma.svg",
       "personalizable": false,
       "destacado": false
     },
@@ -212,9 +213,181 @@
       "desde": false,
       "descripcion": "",
       "colores": [],
-      "foto": "img/placeholder.svg",
+      "foto": "img/provisional/diadema.svg",
       "personalizable": false,
       "destacado": false
+    },
+    {
+      "id": "patron-rosa",
+      "nombre": "Patrón rosa",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/rosa.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-tulipan",
+      "nombre": "Patrón tulipán",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/tulipan.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-clavel",
+      "nombre": "Patrón clavel",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/clavel.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-amapola",
+      "nombre": "Patrón amapola",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/amapola.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-lavanda",
+      "nombre": "Patrón lavanda",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/lavanda.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-girasol",
+      "nombre": "Patrón girasol",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/girasol.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-peluche-ballena",
+      "nombre": "Patrón peluche ballena",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/ballena.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-llavero-ajolote",
+      "nombre": "Patrón llavero ajolote",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/ajolote.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-choker",
+      "nombre": "Patrón choker",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/choker.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-tobillera",
+      "nombre": "Patrón tobillera",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/tobillera.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-bolso",
+      "nombre": "Patrón bolso",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/bolso.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-goma-de-pelo",
+      "nombre": "Patrón goma de pelo",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/goma.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
+    },
+    {
+      "id": "patron-diadema",
+      "nombre": "Patrón diadema",
+      "categoria": "Patrones",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "Paso a paso para tejerlo tú. 2 patrones por 5 €.",
+      "colores": [],
+      "foto": "img/provisional/diadema.svg",
+      "personalizable": false,
+      "destacado": false,
+      "sello": "Patrón"
     }
-  ]
+  ],
+  "avisos": {
+    "Patrones": "Cada patrón cuesta 3 €. Si te llevas 2, los dos por 5 €."
+  }
 }
