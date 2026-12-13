@@ -9,10 +9,117 @@
   "categorias": [
     "Amigurumis",
     "Accesorios",
-    "Floristería",
-    "Patrones"
+    "Floristería"
   ],
   "productos": [
+    {
+      "id": "peluche-ballena",
+      "nombre": "Peluche ballena",
+      "categoria": "Amigurumis",
+      "precio": 10,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/peluche-ballena.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "peluche-dinosaurio",
+      "nombre": "Peluche dinosaurio",
+      "categoria": "Amigurumis",
+      "precio": 15,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/peluche-dinosaurio.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "llavero-ajolote",
+      "nombre": "Llavero ajolote",
+      "categoria": "Amigurumis",
+      "precio": 6,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/llavero-ajolote.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "llavero-corazon",
+      "nombre": "Llavero corazón",
+      "categoria": "Amigurumis",
+      "precio": 4,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/llavero-corazon.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "llavero-luna",
+      "nombre": "Llavero luna",
+      "categoria": "Amigurumis",
+      "precio": 4,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/llavero-luna.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "choker",
+      "nombre": "Choker",
+      "categoria": "Accesorios",
+      "precio": 6,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/choker.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "top",
+      "nombre": "Top",
+      "categoria": "Accesorios",
+      "precio": 20,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/top.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "bolso",
+      "nombre": "Bolso",
+      "categoria": "Accesorios",
+      "precio": 18,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/bolso.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
+    {
+      "id": "goma-de-pelo",
+      "nombre": "Goma de pelo",
+      "categoria": "Accesorios",
+      "precio": 3,
+      "desde": false,
+      "descripcion": "",
+      "colores": [],
+      "foto": "img/productos/goma-de-pelo.jpg",
+      "personalizable": false,
+      "destacado": false
+    },
     {
       "id": "rosa",
       "nombre": "Rosa",
@@ -65,7 +172,7 @@
       "id": "ramo-de-3-claveles",
       "nombre": "Ramo de 3 claveles",
       "categoria": "Floristería",
-      "precio": null,
+      "precio": 15,
       "desde": false,
       "descripcion": "",
       "colores": [],
@@ -108,117 +215,7 @@
       "foto": "img/productos/ramo-grande-variado.jpg",
       "personalizable": false,
       "destacado": false
-    },
-    {
-      "id": "peluche-ballena",
-      "nombre": "Peluche ballena",
-      "categoria": "Amigurumis",
-      "precio": 10,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/peluche-ballena.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "peluche-dinosaurio",
-      "nombre": "Peluche dinosaurio",
-      "categoria": "Amigurumis",
-      "precio": null,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/peluche-dinosaurio.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "llavero-ajolote",
-      "nombre": "Llavero ajolote",
-      "categoria": "Amigurumis",
-      "precio": 6,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/llavero-ajolote.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "choker",
-      "nombre": "Choker",
-      "categoria": "Accesorios",
-      "precio": 6,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/choker.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "top",
-      "nombre": "Top",
-      "categoria": "Accesorios",
-      "precio": null,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/top.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "bolso",
-      "nombre": "Bolso",
-      "categoria": "Accesorios",
-      "precio": 18,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/bolso.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "goma-de-pelo",
-      "nombre": "Goma de pelo",
-      "categoria": "Accesorios",
-      "precio": 3,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/goma-de-pelo.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "llavero-corazon",
-      "nombre": "Llavero corazón",
-      "categoria": "Accesorios",
-      "precio": null,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/llavero-corazon.jpg",
-      "personalizable": false,
-      "destacado": false
-    },
-    {
-      "id": "llavero-luna",
-      "nombre": "Llavero luna",
-      "categoria": "Accesorios",
-      "precio": null,
-      "desde": false,
-      "descripcion": "",
-      "colores": [],
-      "foto": "img/productos/llavero-luna.jpg",
-      "personalizable": false,
-      "destacado": false
     }
   ],
-  "avisos": {
-    "Patrones": "Cada patrón cuesta 3 €. Si te llevas 2, los dos por 5 €."
-  }
+  "mensaje_patrones": "Hola! Estoy interesadx en uno de tus patrones. Quedo atentx, Gracias!!"
 }

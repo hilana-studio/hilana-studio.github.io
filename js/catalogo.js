@@ -86,6 +86,10 @@ function textosGenerales(tienda) {
   document.querySelectorAll("[data-marca]").forEach(e => (e.textContent = tienda.marca));
   document.querySelectorAll("[data-ciudad]").forEach(e => (e.textContent = tienda.ciudad));
   document.querySelectorAll("[data-lema]").forEach(e => (e.textContent = tienda.lema));
+  document.querySelectorAll('[data-contacto="patrones"]').forEach(a => {
+    a.href = enlaceContacto(tienda, tienda.mensaje_patrones);
+    a.dataset.mensaje = tienda.mensaje_patrones;
+  });
   document.querySelectorAll('[data-contacto="encargo"]').forEach(a => {
     a.href = enlaceContacto(tienda, tienda.mensaje_encargo);
     a.dataset.mensaje = tienda.mensaje_encargo;
