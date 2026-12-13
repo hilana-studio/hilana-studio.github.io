@@ -31,7 +31,7 @@ function tarjeta(p, tienda) {
       </div>
       <div class="cuerpo">
         <h3>${escapar(p.nombre)}</h3>
-        <div class="precio">${p.desde ? "<small>desde</small> " : ""}${euros.format(p.precio)}</div>
+        <div class="precio">${p.precio == null ? "Consultar precio" : (p.desde ? "<small>desde</small> " : "") + euros.format(p.precio)}</div>
         ${p.descripcion ? `<p>${escapar(p.descripcion)}</p>` : ""}
         ${colores ? `<div class="colores">${colores}</div>` : ""}
         <a class="boton" href="${enlaceContacto(tienda, texto)}" target="_blank" rel="noopener" data-mensaje="${escapar(texto)}">Lo quiero</a>
